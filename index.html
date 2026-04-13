@@ -127,15 +127,16 @@ body {
 
 /* ===== TRUST ===== */
 .trust-strip {
-  display: flex; justify-content: center; gap: 24px;
-  padding: 18px 20px; background: var(--white);
+  display: flex; justify-content: space-around; align-items: center;
+  padding: 14px 12px; background: var(--white);
   border-bottom: 1px solid var(--gray-200);
 }
 .trust-item {
-  display: flex; align-items: center; gap: 6px;
-  font-size: 12px; color: var(--gray-600); font-weight: 500;
+  display: flex; align-items: center; gap: 5px;
+  font-size: 11px; color: var(--gray-600); font-weight: 500;
+  white-space: nowrap;
 }
-.trust-item svg { width: 16px; height: 16px; color: var(--blue); flex-shrink: 0; }
+.trust-item svg { width: 14px; height: 14px; color: var(--blue); flex-shrink: 0; }
 
 /* ===== SECTION ===== */
 .section { padding: 48px 20px; }
@@ -493,23 +494,23 @@ body {
 }
 .compare-table .col-label {
   font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.7);
-  width: 28%;
+  width: 32%;
 }
 .compare-table .col-gen {
-  width: 36%; text-align: center;
+  width: 34%; text-align: center;
 }
 .compare-table .col-nike {
-  width: 36%; text-align: center;
+  width: 34%; text-align: center;
 }
 .tag-bad {
   display: inline-block; padding: 3px 9px; border-radius: 4px;
-  font-size: 11px; font-weight: 700;
+  font-size: 11px; font-weight: 700; text-align: center; line-height: 1.4;
   background: rgba(239,68,68,0.15); color: #f87171;
   border: 1px solid rgba(239,68,68,0.3);
 }
 .tag-good {
   display: inline-block; padding: 3px 9px; border-radius: 4px;
-  font-size: 11px; font-weight: 700;
+  font-size: 11px; font-weight: 700; text-align: center; line-height: 1.4;
   background: rgba(52,211,153,0.15); color: #34d399;
   border: 1px solid rgba(52,211,153,0.3);
 }
@@ -769,7 +770,7 @@ body {
         <table class="compare-table">
           <thead>
             <tr>
-              <th class="col-label">구분</th>
+              <th class="col-label" style="width:28%"></th>
               <th class="col-gen">일반 변호인</th>
               <th class="col-nike">니케</th>
             </tr>
@@ -777,23 +778,23 @@ body {
           <tbody>
             <tr>
               <td class="col-label">진술 구성</td>
-              <td class="col-gen"><span class="tag-bad">감으로 구성</span></td>
-              <td class="col-nike"><span class="tag-good">전문 기법 적용</span></td>
+              <td class="col-gen"><span class="tag-bad">감으로<br>구성</span></td>
+              <td class="col-nike"><span class="tag-good">전문 기법<br>적용</span></td>
             </tr>
             <tr>
-              <td class="col-label">오류 · 누락</td>
-              <td class="col-gen"><span class="tag-bad">발생 위험 높음</span></td>
-              <td class="col-nike"><span class="tag-good">사전 방어 설계</span></td>
+              <td class="col-label">오류·누락</td>
+              <td class="col-gen"><span class="tag-bad">발생 위험<br>높음</span></td>
+              <td class="col-nike"><span class="tag-good">사전 방어<br>설계</span></td>
             </tr>
             <tr>
               <td class="col-label">신빙성 입증</td>
-              <td class="col-gen"><span class="tag-bad">변호사 주관</span></td>
-              <td class="col-nike"><span class="tag-good">논리적 입증</span></td>
+              <td class="col-gen"><span class="tag-bad">변호사<br>주관</span></td>
+              <td class="col-nike"><span class="tag-good">논리적<br>입증</span></td>
             </tr>
             <tr>
               <td class="col-label">전문가 참여</td>
               <td class="col-gen"><span class="tag-bad">없음</span></td>
-              <td class="col-nike"><span class="tag-good">분석관 상시분석</span></td>
+              <td class="col-nike"><span class="tag-good">분석관<br>상시분석</span></td>
             </tr>
           </tbody>
         </table>
